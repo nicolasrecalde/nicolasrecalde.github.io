@@ -1,0 +1,129 @@
+cv:
+  name: Nicolas Récalde
+  label:
+  email: nicolas.recalde@proton.me
+  location:
+  image: ""
+  summary: Seeking a post-doctoral position in the field of modelling mantle dynamics. My core interest focuses on better understanding the thermo-chemical evolution of planetary mantles. Using my expertise in analysing and interpreting mantle convection models and given my experience in tackling inter-disciplinary questions, I believe I can bring relevant contribution to your project.
+
+  address:
+    street: La Faye
+    city: Montsauche-les-Settons
+    region: France
+    postalCode: 58230
+    countryCode: Fr
+
+  sections:
+    Experience:
+      - company: Cardiff University
+        position: PhD Student
+        location: Cardiff, Wales
+        start_date: 2021
+        end_date: 2026
+#        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+        highlights:
+          - Using TERRA 3D spherical thermo-chemical convection and circulation models (in both compressible and incompressible settings)
+          - Developed analysis tools within mantle convection code TERRA= multi-dimensional histogram module, generalising information transfer from tracers to the grid
+          - Explored the influence of thermal evolution on mantle processing history focusing on preservation of primitive undegassed mantle
+          - Investigated the role of oceanic crust density, heating mode and continental crust extraction on 40Ar degassing
+          - Worked on the ability of mantle circulation models to generate LLSVP-like signatures, and whether those structures could act as a reservoir for 3He and 40Ar
+          - Supervised by J. Huw Davies
+          
+      - position: Associate Fellow of the Higher Education Academy
+        summary: awarded by the Cardiff University Education Fellowship Programme in 2025
+        location: Cardiff, Wales
+        start_date: 2024
+        end_date: 2025
+        
+      - company: Cardiff University
+        position: Demonstrator
+        location: Cardiff, Wales
+        start_date: 2022
+        end_date: 2024
+        summary: Introduction to ArcGIS software practicals for first year undergraduate students
+        highlights:
+          - 9 weeks course, 4 groups of about 50 students
+          - 3 iterations from 2022 to 2024
+          
+      - start_date: 2022
+        end_date: 2024
+        summary: Introduction to Python and numerical modelling practicals using Spyder for fourth year integrated master students
+        highlights:
+          - 7 weeks course, 2 groups of about 30 students
+          - 1 iteration in 2022
+              
+      - postion: Demonstrator
+        start_date: 2022
+        end_date: 2024
+        summary: Hydrology and geomorphology practicals (Excel, GIS, Field work) for second year undergraduate student
+        highlights:
+            - 7 weeks course, 2 groups of about 30 students
+            - one-day field trips
+            - 1 iteration in 2022
+            
+      - company: <a href='https://lpg-umr6112.fr'>LPG Nantes ⇱</a>
+        position: M2 5 months Internship
+        location: Nantes
+        start_date: 2021
+        end_date: 2021
+        highlights:
+          - Work on the influence of planet size and internal heating on partial melting of the mantle and its influence on global heat transfer.
+          - Conducted numerical investigation using OEDIPUS mantle convection code and python for post-processing.
+          - Supervised by G.Choblet, M. Kervazo and A. Bézos
+
+      - company: <a href='https://lpg-umr6112.fr'>LPG Nantes ⇱</a>
+        position: M1 2 months Internship
+        location: Nantes
+        start_date: 2020
+        end_date: 2020
+        highlights:
+          -  Modelling electrical conductivity profiles of the Lunar mantle, testing the influence of composition, temperature and water content.
+          -  Using PERPLEX, fortran and matlab.
+          -  Supervised by O. Verhoeven
+
+    Education:
+      - institution: Université de Nantes
+        location: Nantes
+        url: https://sciences-techniques.univ-nantes.fr/formations/masters/master-stpe
+        area: Earth and Planetary Sciences
+        studyType: Master Degree
+        start_date: 2019
+        end_date: 2021
+        highlights:
+          - High honours
+
+      - institution: Université de Bourgogne
+        location: Dijon
+        url: https://ufr-svte.u-bourgogne.fr
+        area: Earth, Planetary and Environmental Sciences
+        studyType: Undergraduate Degree
+        start_date: 2016
+        end_date: 2019
+        highlights:
+          - High honours
+
+    Skills:
+      - name: Programming Languages
+        level: fluent
+        icon: fa-solid fa-code
+        keywords: "Fortran, Python, Bash, Git, Latex"
+     
+      - name: Programming Languages
+        level: encountered
+        icon: fa-solid fa-code
+        keywords: "Matlab, SQL, IDL, R"
+        
+      - name: Mantle convection codes
+        icon: fa-solid fa-laptop-code
+        keywords: "TERRA, OEDIPUS, introduced to ASPECT"
+        
+      - name: Softwares
+        icon: fa-solid fa-tag
+        keywords: "ParaView, QGIS, ArcGIS"
+        
+    Languages:
+      - name: French
+        summary: "Native speaker"
+
+      - name: English
+        summary: "Fluent"
