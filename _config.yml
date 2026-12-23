@@ -4,11 +4,9 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Nicolas
-middle_name: #
 last_name: Récalde
 contact_note: nicolas.recalde@proton.me
-description:
-footer_text:
+description: Personal research website
 keywords: geophysics, geodynamics, mantle, convection, noble gases, differentiation, # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)

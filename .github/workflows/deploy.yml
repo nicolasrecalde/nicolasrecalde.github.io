@@ -109,3 +109,5 @@ jobs:
         with:
           folder: _site
           branch: gh-pages
+          clean: true
+          force: true
