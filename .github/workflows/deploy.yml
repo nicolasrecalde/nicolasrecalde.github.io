@@ -110,4 +110,3 @@ jobs:
           folder: _site
           branch: gh-pages
           clean: true
-          force: true
