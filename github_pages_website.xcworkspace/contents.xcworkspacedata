@@ -1,0 +1,1075 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <Group
+      location = "group:_bibliography"
+      name = "_bibliography">
+      <FileRef
+         location = "group:papers.bib">
+      </FileRef>
+   </Group>
+   <FileRef
+      location = "group:_config.yml">
+   </FileRef>
+   <Group
+      location = "group:_data"
+      name = "_data">
+      <FileRef
+         location = "group:venues.yml">
+      </FileRef>
+      <FileRef
+         location = "group:cv.yml">
+      </FileRef>
+      <FileRef
+         location = "group:featured_plugins.yml">
+      </FileRef>
+      <FileRef
+         location = "group:socials.yml">
+      </FileRef>
+   </Group>
+   <Group
+      location = "group:_pages"
+      name = "_pages">
+      <FileRef
+         location = "group:cv.md">
+      </FileRef>
+      <FileRef
+         location = "group:blog.md">
+      </FileRef>
+      <FileRef
+         location = "group:dropdown.md">
+      </FileRef>
+      <FileRef
+         location = "group:publications.md">
+      </FileRef>
+      <FileRef
+         location = "group:404.md">
+      </FileRef>
+      <FileRef
+         location = "group:about.md">
+      </FileRef>
+   </Group>
+   <Group
+      location = "group:_posts"
+      name = "_posts">
+      <FileRef
+         location = "group:2020-06-15-Rapport-M1.md">
+      </FileRef>
+      <FileRef
+         location = "group:2021-06-15-Rapport-M2.md">
+      </FileRef>
+      <FileRef
+         location = "group:2022-09-10-Lovelace.md">
+      </FileRef>
+      <FileRef
+         location = "group:2023-07-20-Goldschmidt.md">
+      </FileRef>
+      <FileRef
+         location = "group:2024-01-10-SEDI.md">
+      </FileRef>
+      <FileRef
+         location = "group:2024-05-10-EGU.md">
+      </FileRef>
+      <FileRef
+         location = "group:2024-10-01-Lovelace.md">
+      </FileRef>
+      <FileRef
+         location = "group:2024-12-09-AGU.md">
+      </FileRef>
+      <FileRef
+         location = "group:2025-06-20-Club-SVT-Planeto.md">
+      </FileRef>
+   </Group>
+   <Group
+      location = "group:_sass"
+      name = "_sass">
+      <FileRef
+         location = "group:_custom-theme.scss">
+      </FileRef>
+   </Group>
+   <Group
+      location = "group:_site"
+      name = "_site">
+      <FileRef
+         location = "group:feed.xml">
+      </FileRef>
+      <FileRef
+         location = "group:index.html">
+      </FileRef>
+      <FileRef
+         location = "group:requirements.txt">
+      </FileRef>
+      <Group
+         location = "group:test"
+         name = "test">
+         <FileRef
+            location = "group:integration_css_minify.sh">
+         </FileRef>
+         <FileRef
+            location = "group:integration_bootstrap_compat.sh">
+         </FileRef>
+         <FileRef
+            location = "group:style_contract.js">
+         </FileRef>
+         <FileRef
+            location = "group:integration_comments.sh">
+         </FileRef>
+         <FileRef
+            location = "group:integration_new_plugins.sh">
+         </FileRef>
+         <Group
+            location = "group:visual"
+            name = "visual">
+            <FileRef
+               location = "group:distill.spec.js">
+            </FileRef>
+            <FileRef
+               location = "group:playwright.config.js">
+            </FileRef>
+            <FileRef
+               location = "group:interactions.spec.js">
+            </FileRef>
+            <FileRef
+               location = "group:helpers.js">
+            </FileRef>
+            <FileRef
+               location = "group:parity.spec.js">
+            </FileRef>
+         </Group>
+         <FileRef
+            location = "group:integration_upgrade_cli.sh">
+         </FileRef>
+         <FileRef
+            location = "group:integration_distill.sh">
+         </FileRef>
+         <FileRef
+            location = "group:integration_plugin_toggles.sh">
+         </FileRef>
+      </Group>
+      <Group
+         location = "group:publications"
+         name = "publications">
+         <FileRef
+            location = "group:index.html">
+         </FileRef>
+      </Group>
+      <FileRef
+         location = "group:404.html">
+      </FileRef>
+      <Group
+         location = "group:blog"
+         name = "blog">
+         <Group
+            location = "group:2022"
+            name = "2022">
+            <FileRef
+               location = "group:index.html">
+            </FileRef>
+            <Group
+               location = "group:Lovelace"
+               name = "Lovelace">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:2025"
+            name = "2025">
+            <FileRef
+               location = "group:index.html">
+            </FileRef>
+            <Group
+               location = "group:Club-SVT-Planeto"
+               name = "Club-SVT-Planeto">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:2024"
+            name = "2024">
+            <Group
+               location = "group:AGU"
+               name = "AGU">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:EGU"
+               name = "EGU">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+            <FileRef
+               location = "group:index.html">
+            </FileRef>
+            <Group
+               location = "group:SEDI"
+               name = "SEDI">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:Lovelace"
+               name = "Lovelace">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:2023"
+            name = "2023">
+            <FileRef
+               location = "group:index.html">
+            </FileRef>
+            <Group
+               location = "group:Goldschmidt"
+               name = "Goldschmidt">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+         </Group>
+         <FileRef
+            location = "group:index.html">
+         </FileRef>
+         <Group
+            location = "group:category"
+            name = "category">
+            <Group
+               location = "group:post"
+               name = "post">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:conference"
+               name = "conference">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:outreach"
+               name = "outreach">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:2021"
+            name = "2021">
+            <FileRef
+               location = "group:index.html">
+            </FileRef>
+            <Group
+               location = "group:Rapport-M2"
+               name = "Rapport-M2">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:2020"
+            name = "2020">
+            <FileRef
+               location = "group:index.html">
+            </FileRef>
+            <Group
+               location = "group:Rapport-M1"
+               name = "Rapport-M1">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:tag"
+            name = "tag">
+            <Group
+               location = "group:pico-session"
+               name = "pico-session">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:master-thesis"
+               name = "master-thesis">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:poster"
+               name = "poster">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:talk"
+               name = "talk">
+               <FileRef
+                  location = "group:index.html">
+               </FileRef>
+            </Group>
+         </Group>
+      </Group>
+      <Group
+         location = "group:_pages"
+         name = "_pages">
+         <Group
+            location = "group:dropdown"
+            name = "dropdown">
+            <FileRef
+               location = "group:index.html">
+            </FileRef>
+         </Group>
+      </Group>
+      <FileRef
+         location = "group:google6b8803d9fa4a0b4d.html">
+      </FileRef>
+      <FileRef
+         location = "group:sitemap.xml">
+      </FileRef>
+      <Group
+         location = "group:cv"
+         name = "cv">
+         <FileRef
+            location = "group:index.html">
+         </FileRef>
+      </Group>
+      <FileRef
+         location = "group:robots.txt">
+      </FileRef>
+      <Group
+         location = "group:assets"
+         name = "assets">
+         <Group
+            location = "group:al_math"
+            name = "al_math">
+            <Group
+               location = "group:js"
+               name = "js">
+               <FileRef
+                  location = "group:mathjax-setup.js">
+               </FileRef>
+               <FileRef
+                  location = "group:pseudocode-setup.js">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:al_charts"
+            name = "al_charts">
+            <Group
+               location = "group:js"
+               name = "js">
+               <FileRef
+                  location = "group:diff2html-setup.js">
+               </FileRef>
+               <FileRef
+                  location = "group:chartjs-setup.js">
+               </FileRef>
+               <FileRef
+                  location = "group:vega-setup.js">
+               </FileRef>
+               <FileRef
+                  location = "group:mermaid-setup.js">
+               </FileRef>
+               <FileRef
+                  location = "group:leaflet-setup.js">
+               </FileRef>
+               <FileRef
+                  location = "group:plotly-setup.js">
+               </FileRef>
+               <FileRef
+                  location = "group:echarts-setup.js">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:css"
+            name = "css">
+            <FileRef
+               location = "group:jupyter.css">
+            </FileRef>
+            <FileRef
+               location = "group:al-folio-distill.css">
+            </FileRef>
+            <FileRef
+               location = "group:main.css.map">
+            </FileRef>
+            <FileRef
+               location = "group:jupyter-grade3.css">
+            </FileRef>
+            <FileRef
+               location = "group:jekyll-pygments-themes-github.css">
+            </FileRef>
+            <FileRef
+               location = "group:al-folio-cv.css">
+            </FileRef>
+            <FileRef
+               location = "group:jekyll-pygments-themes-native.css">
+            </FileRef>
+            <FileRef
+               location = "group:main.css">
+            </FileRef>
+            <FileRef
+               location = "group:tailwind.css">
+            </FileRef>
+            <FileRef
+               location = "group:jupyter-monokai.css">
+            </FileRef>
+         </Group>
+         <Group
+            location = "group:js"
+            name = "js">
+            <Group
+               location = "group:distillpub"
+               name = "distillpub">
+               <FileRef
+                  location = "group:transforms.v2.js">
+               </FileRef>
+               <FileRef
+                  location = "group:template.v2.js.map">
+               </FileRef>
+               <FileRef
+                  location = "group:provenance.json">
+               </FileRef>
+               <FileRef
+                  location = "group:overrides.js">
+               </FileRef>
+               <FileRef
+                  location = "group:template.v2.js">
+               </FileRef>
+               <FileRef
+                  location = "group:transforms.v2.js.map">
+               </FileRef>
+            </Group>
+            <FileRef
+               location = "group:tooltips-setup.js">
+            </FileRef>
+            <FileRef
+               location = "group:progress-bar.js">
+            </FileRef>
+            <FileRef
+               location = "group:bibsearch.js">
+            </FileRef>
+            <FileRef
+               location = "group:tabs.js">
+            </FileRef>
+            <FileRef
+               location = "group:typograms.js">
+            </FileRef>
+            <FileRef
+               location = "group:theme.js">
+            </FileRef>
+            <FileRef
+               location = "group:masonry.js">
+            </FileRef>
+            <FileRef
+               location = "group:nav-toggle.js">
+            </FileRef>
+            <FileRef
+               location = "group:table-engine.js">
+            </FileRef>
+            <FileRef
+               location = "group:copy_code.js">
+            </FileRef>
+            <FileRef
+               location = "group:no_defer.js">
+            </FileRef>
+            <FileRef
+               location = "group:common.js">
+            </FileRef>
+            <FileRef
+               location = "group:highlight-search-term.js">
+            </FileRef>
+            <FileRef
+               location = "group:calendar-setup.js">
+            </FileRef>
+            <FileRef
+               location = "group:jupyter_new_tab.js">
+            </FileRef>
+         </Group>
+         <Group
+            location = "group:pdf"
+            name = "pdf">
+            <FileRef
+               location = "group:AGU24_Recalde.pdf">
+            </FileRef>
+            <FileRef
+               location = "group:GS23_Recalde.pdf">
+            </FileRef>
+            <FileRef
+               location = "group:LV22_Recalde.pdf">
+            </FileRef>
+            <FileRef
+               location = "group:NR_CV.pdf">
+            </FileRef>
+            <FileRef
+               location = "group:LV24_Recalde.pdf">
+            </FileRef>
+            <FileRef
+               location = "group:SEDI24_Recalde.pdf">
+            </FileRef>
+            <FileRef
+               location = "group:EGU24_Recalde.pdf">
+            </FileRef>
+            <FileRef
+               location = "group:Recalde_melting.pdf">
+            </FileRef>
+            <FileRef
+               location = "group:SVT-Planeto-25.pdf">
+            </FileRef>
+            <FileRef
+               location = "group:Recalde_lunar.pdf">
+            </FileRef>
+         </Group>
+         <Group
+            location = "group:tailwind"
+            name = "tailwind">
+            <FileRef
+               location = "group:app.css">
+            </FileRef>
+            <FileRef
+               location = "group:input.css">
+            </FileRef>
+            <FileRef
+               location = "group:bootstrap-compat.input.css">
+            </FileRef>
+         </Group>
+         <Group
+            location = "group:img"
+            name = "img">
+            <FileRef
+               location = "group:header.gif">
+            </FileRef>
+            <FileRef
+               location = "group:404-480.webp">
+            </FileRef>
+            <FileRef
+               location = "group:favicon-480.webp">
+            </FileRef>
+            <FileRef
+               location = "group:header_alt.gif">
+            </FileRef>
+            <FileRef
+               location = "group:favicon-1400.webp">
+            </FileRef>
+            <FileRef
+               location = "group:header_alt-800.webp">
+            </FileRef>
+            <FileRef
+               location = "group:header-1400.webp">
+            </FileRef>
+            <FileRef
+               location = "group:header-480.webp">
+            </FileRef>
+            <FileRef
+               location = "group:404-1400.webp">
+            </FileRef>
+            <FileRef
+               location = "group:prof_pic-480.webp">
+            </FileRef>
+            <FileRef
+               location = "group:header-800.webp">
+            </FileRef>
+            <FileRef
+               location = "group:favicon.png">
+            </FileRef>
+            <FileRef
+               location = "group:header.png">
+            </FileRef>
+            <FileRef
+               location = "group:404.gif">
+            </FileRef>
+            <FileRef
+               location = "group:header_alt-1400.webp">
+            </FileRef>
+            <FileRef
+               location = "group:prof_pic-800.webp">
+            </FileRef>
+            <FileRef
+               location = "group:prof_pic-1400.webp">
+            </FileRef>
+            <FileRef
+               location = "group:404-800.webp">
+            </FileRef>
+            <FileRef
+               location = "group:favicon-800.webp">
+            </FileRef>
+            <FileRef
+               location = "group:prof_pic.png">
+            </FileRef>
+            <FileRef
+               location = "group:header_alt-480.webp">
+            </FileRef>
+         </Group>
+         <Group
+            location = "group:al_img_tools"
+            name = "al_img_tools">
+            <Group
+               location = "group:css"
+               name = "css">
+               <FileRef
+                  location = "group:lightbox2-adapter.css">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:js"
+               name = "js">
+               <FileRef
+                  location = "group:venobox-setup.js">
+               </FileRef>
+               <FileRef
+                  location = "group:zoom.js">
+               </FileRef>
+               <FileRef
+                  location = "group:lightbox2-adapter.js">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:al_marimo"
+            name = "al_marimo">
+            <Group
+               location = "group:css"
+               name = "css">
+               <FileRef
+                  location = "group:marimo.css">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:js"
+               name = "js">
+               <FileRef
+                  location = "group:marimo-init.js">
+               </FileRef>
+               <FileRef
+                  location = "group:marimo-snippets.js">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:al_rtl"
+            name = "al_rtl">
+            <Group
+               location = "group:css"
+               name = "css">
+               <FileRef
+                  location = "group:rtl.css">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:al_newsletter"
+            name = "al_newsletter">
+            <Group
+               location = "group:js"
+               name = "js">
+               <FileRef
+                  location = "group:newsletter.js">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:al_search"
+            name = "al_search">
+            <Group
+               location = "group:js"
+               name = "js">
+               <FileRef
+                  location = "group:search-setup.js">
+               </FileRef>
+               <Group
+                  location = "group:search"
+                  name = "search">
+                  <FileRef
+                     location = "group:ninja-keys.min.js">
+                  </FileRef>
+                  <Group
+                     location = "group:lit"
+                     name = "lit">
+                     <Group
+                        location = "group:directives"
+                        name = "directives">
+                        <FileRef
+                           location = "group:live.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:ref.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:class-map.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:join.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:repeat.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:unsafe-html.min.js">
+                        </FileRef>
+                     </Group>
+                     <FileRef
+                        location = "group:decorators.min.js">
+                     </FileRef>
+                     <FileRef
+                        location = "group:index.min.js">
+                     </FileRef>
+                  </Group>
+                  <FileRef
+                     location = "group:ninja-action.min.js">
+                  </FileRef>
+                  <Group
+                     location = "group:hotkeys-js"
+                     name = "hotkeys-js">
+                     <FileRef
+                        location = "group:hotkeys.esm.min.js">
+                     </FileRef>
+                  </Group>
+                  <FileRef
+                     location = "group:ninja-footer.min.js">
+                  </FileRef>
+                  <FileRef
+                     location = "group:base-styles.min.js">
+                  </FileRef>
+                  <Group
+                     location = "group:lit-html"
+                     name = "lit-html">
+                     <Group
+                        location = "group:directives"
+                        name = "directives">
+                        <FileRef
+                           location = "group:live.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:ref.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:class-map.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:join.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:repeat.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:unsafe-html.min.js">
+                        </FileRef>
+                     </Group>
+                     <FileRef
+                        location = "group:is-server.min.js">
+                     </FileRef>
+                     <FileRef
+                        location = "group:lit-html.min.js">
+                     </FileRef>
+                  </Group>
+                  <FileRef
+                     location = "group:ninja-header.min.js">
+                  </FileRef>
+                  <Group
+                     location = "group:reactive-element"
+                     name = "reactive-element">
+                     <Group
+                        location = "group:decorators"
+                        name = "decorators">
+                        <FileRef
+                           location = "group:state.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:property.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:query.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:query-assigned-elements.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:event-options.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:query-async.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:custom-element.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:query-assigned-nodes.min.js">
+                        </FileRef>
+                        <FileRef
+                           location = "group:query-all.min.js">
+                        </FileRef>
+                     </Group>
+                     <FileRef
+                        location = "group:reactive-element.min.js">
+                     </FileRef>
+                  </Group>
+                  <FileRef
+                     location = "group:command-score.min.js">
+                  </FileRef>
+                  <Group
+                     location = "group:lit-element"
+                     name = "lit-element">
+                     <FileRef
+                        location = "group:lit-element.min.js">
+                     </FileRef>
+                  </Group>
+               </Group>
+               <FileRef
+                  location = "group:shortcut-key.js">
+               </FileRef>
+            </Group>
+         </Group>
+      </Group>
+   </Group>
+   <Group
+      location = "group:assets"
+      name = "assets">
+      <Group
+         location = "group:css"
+         name = "css">
+         <FileRef
+            location = "group:main.scss">
+         </FileRef>
+      </Group>
+      <Group
+         location = "group:pdf"
+         name = "pdf">
+         <FileRef
+            location = "group:AGU24_Recalde.pdf">
+         </FileRef>
+         <FileRef
+            location = "group:GS23_Recalde.pdf">
+         </FileRef>
+         <FileRef
+            location = "group:LV22_Recalde.pdf">
+         </FileRef>
+         <FileRef
+            location = "group:NR_CV.pdf">
+         </FileRef>
+         <FileRef
+            location = "group:LV24_Recalde.pdf">
+         </FileRef>
+         <FileRef
+            location = "group:SEDI24_Recalde.pdf">
+         </FileRef>
+         <FileRef
+            location = "group:EGU24_Recalde.pdf">
+         </FileRef>
+         <FileRef
+            location = "group:Recalde_melting.pdf">
+         </FileRef>
+         <FileRef
+            location = "group:SVT-Planeto-25.pdf">
+         </FileRef>
+         <FileRef
+            location = "group:Recalde_lunar.pdf">
+         </FileRef>
+      </Group>
+      <Group
+         location = "group:img"
+         name = "img">
+         <FileRef
+            location = "group:header.gif">
+         </FileRef>
+         <FileRef
+            location = "group:header_alt.gif">
+         </FileRef>
+         <FileRef
+            location = "group:favicon.png">
+         </FileRef>
+         <FileRef
+            location = "group:header.png">
+         </FileRef>
+         <FileRef
+            location = "group:404.gif">
+         </FileRef>
+         <FileRef
+            location = "group:prof_pic.png">
+         </FileRef>
+      </Group>
+   </Group>
+   <Group
+      location = "group:bin"
+      name = "bin">
+      <FileRef
+         location = "group:generate_star_history.py">
+      </FileRef>
+      <FileRef
+         location = "group:al-folio">
+      </FileRef>
+      <FileRef
+         location = "group:cibuild">
+      </FileRef>
+      <FileRef
+         location = "group:deploy">
+      </FileRef>
+      <FileRef
+         location = "group:update_scholar_citations.py">
+      </FileRef>
+      <FileRef
+         location = "group:setup-python-deps">
+      </FileRef>
+      <FileRef
+         location = "group:capture_screenshots.js">
+      </FileRef>
+      <FileRef
+         location = "group:entry_point.sh">
+      </FileRef>
+   </Group>
+   <FileRef
+      location = "group:docker-compose.yml">
+   </FileRef>
+   <FileRef
+      location = "group:docker-compose-slim.yml">
+   </FileRef>
+   <FileRef
+      location = "group:Dockerfile">
+   </FileRef>
+   <Group
+      location = "group:docs"
+      name = "docs">
+      <Group
+         location = "group:releases"
+         name = "releases">
+         <FileRef
+            location = "group:v1.2.md">
+         </FileRef>
+         <FileRef
+            location = "group:v1.1.md">
+         </FileRef>
+      </Group>
+      <FileRef
+         location = "group:ARCHITECTURE.md">
+      </FileRef>
+      <FileRef
+         location = "group:TROUBLESHOOTING.md">
+      </FileRef>
+      <FileRef
+         location = "group:SHOWCASE.md">
+      </FileRef>
+      <FileRef
+         location = "group:QUICKSTART.md">
+      </FileRef>
+      <FileRef
+         location = "group:FAQ.md">
+      </FileRef>
+      <FileRef
+         location = "group:ANALYTICS.md">
+      </FileRef>
+      <FileRef
+         location = "group:INSTALL.md">
+      </FileRef>
+      <FileRef
+         location = "group:README.md">
+      </FileRef>
+      <FileRef
+         location = "group:BOUNDARIES.md">
+      </FileRef>
+      <FileRef
+         location = "group:SEO.md">
+      </FileRef>
+      <FileRef
+         location = "group:CONTRIBUTING.md">
+      </FileRef>
+      <FileRef
+         location = "group:AGENTS.md">
+      </FileRef>
+      <FileRef
+         location = "group:CLAUDE.md">
+      </FileRef>
+      <FileRef
+         location = "group:CUSTOMIZE.md">
+      </FileRef>
+   </Group>
+   <FileRef
+      location = "group:Gemfile">
+   </FileRef>
+   <FileRef
+      location = "group:Gemfile.lock">
+   </FileRef>
+   <FileRef
+      location = "group:google6b8803d9fa4a0b4d.html">
+   </FileRef>
+   <FileRef
+      location = "group:LICENSE">
+   </FileRef>
+   <FileRef
+      location = "group:package.json">
+   </FileRef>
+   <FileRef
+      location = "group:package-lock.json">
+   </FileRef>
+   <FileRef
+      location = "group:purgecss.config.js">
+   </FileRef>
+   <FileRef
+      location = "group:README.md">
+   </FileRef>
+   <FileRef
+      location = "group:requirements.txt">
+   </FileRef>
+   <Group
+      location = "group:test"
+      name = "test">
+      <FileRef
+         location = "group:integration_css_minify.sh">
+      </FileRef>
+      <FileRef
+         location = "group:integration_bootstrap_compat.sh">
+      </FileRef>
+      <FileRef
+         location = "group:style_contract.js">
+      </FileRef>
+      <FileRef
+         location = "group:integration_comments.sh">
+      </FileRef>
+      <FileRef
+         location = "group:integration_new_plugins.sh">
+      </FileRef>
+      <Group
+         location = "group:visual"
+         name = "visual">
+         <FileRef
+            location = "group:distill.spec.js">
+         </FileRef>
+         <FileRef
+            location = "group:playwright.config.js">
+         </FileRef>
+         <FileRef
+            location = "group:interactions.spec.js">
+         </FileRef>
+         <FileRef
+            location = "group:helpers.js">
+         </FileRef>
+         <FileRef
+            location = "group:parity.spec.js">
+         </FileRef>
+      </Group>
+      <FileRef
+         location = "group:integration_upgrade_cli.sh">
+      </FileRef>
+      <FileRef
+         location = "group:integration_distill.sh">
+      </FileRef>
+      <FileRef
+         location = "group:integration_plugin_toggles.sh">
+      </FileRef>
+   </Group>
+</Workspace>
