@@ -41,7 +41,7 @@ latest_posts:
 >
 > ##### 🏛️ Cardiff University 
 >
-> ##### ✉️ **<RecladeN@cardiff.ac.uk>**
+> ##### ✉️ **<RecaldeN@cardiff.ac.uk>**
 >
 > ##### ✉️ **<nicolas.recalde@proton.me>**
 >
